@@ -1,0 +1,2 @@
+Hello, this is the first example text file.
+It is used to test the .txt file info API.

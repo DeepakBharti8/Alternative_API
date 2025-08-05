@@ -1,0 +1,18 @@
+{
+  "name": "texttoolsapi",
+  "version": "1.0.0",
+  "description": "API to search strings in text files and get info about .txt files in a folder",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

@@ -1,0 +1,5 @@
+This is a sample text file.
+I love eating apples and bananas.
+Apple pie is my favorite dessert.
+Nothing beats a fresh apple in the morning.
+This line does not mention the fruit.
